@@ -31,11 +31,7 @@ const Hero = () => {
           Get Started for Free
         </button>
 
-        <button
-          className="bg-white px-10 py-3 rounded-lg border border-gray-300 hover:scale-105 active:scale-95 transition"
-        >
-          Watch Product Demo
-        </button>
+       
       </div>
 
       {/* Social Proof */}
